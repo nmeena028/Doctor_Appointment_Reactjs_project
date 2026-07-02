@@ -11,7 +11,7 @@ const doctors = [
     availability: "Available",
     consultationFee: 800,
     rating: 4.9,
-    image: "https://randomuser.me/api/portraits/men/45.jpg",
+    image: "https://th.bing.com/th/id/OIP.7tVwz8jQ4I_6HHx2Kh7kTAAAAA?w=180&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
   },
   {
     id: 102,
@@ -44,7 +44,7 @@ const doctors = [
     availability: "Available",
     consultationFee: 600,
     rating: 4.1,
-    image: "https://th.bing.com/th/id/OIP.7V5DRN2aldzP7aySPFO9fQAAAA?w=173&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    image: "https://yt3.googleusercontent.com/ytc/AIdro_mhgbZCLMrjf_pmpWtoJgJD4KvQgz4IfXYoaFi2et7KKIc=s900-c-k-c0x00ffffff-no-rj",
   },
   {
     id: 105,
